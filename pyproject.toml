@@ -48,7 +48,7 @@ zxcvbn = "^4.4.28"
 
 # Caching & Performance
 redis = "^7.1.0"
-cachetools = ">=5.5,<7"
+cachetools = ">=5.5,<8"
 
 # Task Scheduling
 APScheduler = "^3.10.0"
