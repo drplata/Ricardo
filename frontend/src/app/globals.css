@@ -1,0 +1,728 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================================
+   Strategy Investor Design System v2.0 - "The Mercury Shift"
+   Brand Colors: Royal Aubergine (#720886) + Mercury-style cleanliness
+   ============================================================================ */
+
+@layer base {
+  :root {
+    /* Mercury-Style Light Theme */
+    --background: 240 5% 96%;          /* Vapor White #F5F5F7 */
+    --foreground: 0 0% 20%;            /* Carbon #333333 */
+
+    --card: 0 0% 100%;                 /* Pure White #FFFFFF */
+    --card-foreground: 0 0% 20%;       /* Carbon */
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+
+    /* Royal Aubergine Primary */
+    --primary: 293 91% 28%;            /* #720886 */
+    --primary-foreground: 0 0% 100%;   /* White */
+
+    /* Digital Lavender Secondary */
+    --secondary: 293 28% 42%;          /* #7D4F8A */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 240 5% 92%;               /* Slightly darker than background */
+    --muted-foreground: 0 0% 38%;      /* Gray text – WCAG 4.5:1 on white */
+
+    --accent: 293 91% 95%;             /* Light aubergine tint */
+    --accent-foreground: 293 91% 28%;  /* Royal Aubergine */
+
+    --destructive: 0 84% 60%;          /* Red */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;                /* Soft Border #E5E5EA */
+    --input: 0 0% 90%;
+    --ring: 293 91% 28%;               /* Aubergine focus ring */
+
+    /* Mercury-style larger radius */
+    --radius: 1rem;                    /* 16px base */
+    --radius-card: 1.25rem;            /* 20px for cards */
+
+    /* Status Colors */
+    --success: 162 72% 40%;            /* Signal Green #00C896 */
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Chart Colors */
+    --chart-positive: 162 72% 40%;     /* Signal Green */
+    --chart-negative: 0 84% 60%;       /* Red */
+    --chart-primary: 293 91% 28%;      /* Aubergine */
+    --chart-secondary: 293 28% 42%;    /* Lavender */
+  }
+
+  .dark {
+    /* Dark Theme - Dark Grey + Aubergine Accents */
+    --background: 0 0% 10%;            /* Dark Grey #1a1a1a */
+    --foreground: 0 0% 95%;            /* Near white */
+
+    --card: 0 0% 14%;                  /* Slightly lighter #242424 */
+    --card-foreground: 0 0% 95%;
+
+    --popover: 0 0% 14%;
+    --popover-foreground: 0 0% 95%;
+
+    /* Aubergine stays vibrant in dark mode */
+    --primary: 293 91% 40%;            /* Brighter aubergine for dark */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 293 28% 50%;          /* Lighter lavender */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 18%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 293 91% 20%;             /* Dark aubergine tint */
+    --accent-foreground: 293 91% 70%;  /* Light aubergine */
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 293 91% 50%;
+
+    --success: 162 72% 50%;
+    --success-foreground: 0 0% 10%;
+    --warning: 48 96% 53%;
+    --warning-foreground: 0 0% 10%;
+
+    --chart-positive: 162 72% 50%;
+    --chart-negative: 0 62% 55%;
+    --chart-primary: 293 91% 50%;
+    --chart-secondary: 293 28% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans), system-ui, sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Typography - Montserrat for headings */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading), system-ui, sans-serif;
+  }
+
+  h1 {
+    @apply text-3xl font-bold tracking-tight;
+    color: hsl(var(--primary));
+  }
+
+  h2 {
+    @apply text-2xl font-semibold tracking-tight;
+    color: hsl(var(--foreground));
+  }
+
+  h3 {
+    @apply text-xl font-semibold;
+  }
+
+  /* Kicker/Label style */
+  .label-kicker {
+    font-family: var(--font-sans), sans-serif;
+    @apply text-xs font-semibold uppercase tracking-wider text-muted-foreground;
+  }
+}
+
+/* ============================================================================
+   Components - Mercury Style
+   ============================================================================ */
+
+@layer components {
+  /* Buttons - Pill shape with aubergine */
+  .btn {
+    @apply inline-flex items-center justify-center text-sm font-semibold transition-all duration-200 ease-out;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+    @apply disabled:pointer-events-none disabled:opacity-50;
+    font-family: var(--font-heading), system-ui, sans-serif;
+    border-radius: 9999px; /* Full pill */
+  }
+
+  .btn-primary {
+    @apply btn bg-primary text-primary-foreground h-11 px-6 py-2;
+    @apply hover:bg-secondary shadow-sm;
+    @apply active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply btn bg-secondary text-secondary-foreground h-11 px-6 py-2;
+    @apply hover:bg-secondary/80;
+  }
+
+  .btn-outline {
+    @apply btn border-2 border-primary bg-transparent text-primary h-11 px-6 py-2;
+    @apply hover:bg-primary hover:text-primary-foreground;
+  }
+
+  .btn-ghost {
+    @apply btn hover:bg-accent hover:text-accent-foreground h-11 px-6 py-2;
+  }
+
+  .btn-destructive {
+    @apply btn bg-destructive text-destructive-foreground h-11 px-6 py-2;
+    @apply hover:bg-destructive/90;
+  }
+
+  /* Small button variant */
+  .btn-sm {
+    @apply h-9 px-4 text-xs;
+  }
+
+  /* Large button variant */
+  .btn-lg {
+    @apply h-12 px-8 text-base;
+  }
+
+  /* Icon button */
+  .btn-icon {
+    @apply btn h-10 w-10 p-0 rounded-full;
+  }
+
+  /* Input - Mercury style */
+  .input {
+    @apply flex h-11 w-full bg-card px-4 py-2 text-sm;
+    @apply ring-offset-background placeholder:text-muted-foreground;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
+    @apply disabled:cursor-not-allowed disabled:opacity-50;
+    @apply file:border-0 file:bg-transparent file:text-sm file:font-medium;
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius);
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+
+  .input:focus {
+    border-color: hsl(var(--primary));
+  }
+
+  /* Cards - Floating containers with subtle shadow
+     Padding convention: p-6 (default sections), p-5 (compact cards), p-4 (nested items) */
+  .card {
+    @apply bg-card text-card-foreground;
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius-card);
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+  }
+
+  .card:hover {
+    box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.08);
+  }
+
+  .card-interactive:hover {
+    transform: translateY(-2px);
+  }
+
+  .card-header {
+    @apply flex flex-col space-y-1.5 p-6;
+  }
+
+  .card-title {
+    @apply text-xl font-semibold leading-none tracking-tight;
+    font-family: var(--font-heading), system-ui, sans-serif;
+  }
+
+  .card-description {
+    @apply text-sm text-muted-foreground;
+  }
+
+  .card-content {
+    @apply p-6 pt-0;
+  }
+
+  .card-footer {
+    @apply flex items-center p-6 pt-0;
+  }
+
+  /* Badges */
+  .badge {
+    @apply inline-flex items-center border px-3 py-1 text-xs font-semibold;
+    @apply transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2;
+    border-radius: 9999px;
+  }
+
+  .badge-primary {
+    @apply badge border-transparent bg-primary text-primary-foreground;
+  }
+
+  .badge-secondary {
+    @apply badge border-transparent bg-secondary/20 text-secondary;
+  }
+
+  .badge-success {
+    @apply badge border-transparent text-white;
+    background-color: hsl(var(--success));
+  }
+
+  .badge-warning {
+    @apply badge border-transparent text-white;
+    background-color: hsl(var(--warning));
+  }
+
+  .badge-destructive {
+    @apply badge border-transparent bg-destructive text-destructive-foreground;
+  }
+
+  .badge-outline {
+    @apply badge bg-transparent border-current;
+  }
+
+  /* Tables */
+  .table {
+    @apply w-full caption-bottom text-sm;
+  }
+
+  .table-header {
+    @apply [&_tr]:border-b;
+  }
+
+  .table-body {
+    @apply [&_tr:last-child]:border-0;
+  }
+
+  .table-row {
+    @apply border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted;
+  }
+
+  .table-head {
+    @apply h-12 px-4 text-left align-middle font-medium text-muted-foreground;
+    font-family: var(--font-sans), sans-serif;
+    @apply text-xs uppercase tracking-wider;
+  }
+
+  .table-cell {
+    @apply p-4 align-middle;
+  }
+
+  /* Navigation - Sidebar */
+  .nav-item {
+    @apply flex items-center gap-3 px-4 py-3 text-sm font-medium text-muted-foreground;
+    @apply transition-all duration-200 rounded-lg;
+    @apply hover:bg-muted hover:text-foreground;
+  }
+
+  .nav-item-active {
+    @apply bg-primary text-primary-foreground;
+    @apply hover:bg-primary hover:text-primary-foreground;
+    border-radius: 8px;
+  }
+
+  /* ── Glass Card System ─────────────────────────────────────────────────
+     Theme-aware glass-morphic cards used across all pages.
+     Light mode: frosted white with subtle shadow
+     Dark mode: translucent dark with edge glow
+     ──────────────────────────────────────────────────────────────────── */
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-sm;
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius-card);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  }
+
+  .dark .glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.10);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  .glass-card-hover:hover {
+    border-color: hsl(var(--primary) / 0.3);
+    box-shadow: 0 4px 24px rgba(114, 8, 134, 0.08);
+  }
+
+  .dark .glass-card-hover:hover {
+    border-color: rgba(114, 8, 134, 0.4);
+    background: rgba(255, 255, 255, 0.07);
+    box-shadow: 0 4px 30px rgba(114, 8, 134, 0.12);
+  }
+
+  /* Glass-morphic table rows */
+  .glass-table-row {
+    @apply transition-colors duration-200;
+  }
+
+  .glass-table-row:hover {
+    background: hsl(var(--muted) / 0.5);
+  }
+
+  .dark .glass-table-row:hover {
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  /* Glass input fields */
+  .glass-input {
+    @apply flex h-11 w-full px-4 py-2 text-sm;
+    @apply ring-offset-background placeholder:text-muted-foreground;
+    @apply focus-visible:outline-none focus-visible:ring-2
+           focus-visible:ring-primary focus-visible:ring-offset-1;
+    @apply disabled:cursor-not-allowed disabled:opacity-50;
+    background: hsl(var(--card) / 0.8);
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius);
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+
+  .dark .glass-input {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-input:focus {
+    border-color: hsl(var(--primary));
+  }
+
+  /* Glass effect for sticky headers */
+  .glass-header {
+    @apply backdrop-blur-xl;
+    background: hsla(var(--background), 0.8);
+    border-bottom: 1px solid hsl(var(--border));
+  }
+
+  /* Aubergine accent button (solid) */
+  .btn-accent {
+    @apply inline-flex items-center gap-2 px-4 py-2.5 rounded-xl
+           text-white text-sm font-semibold transition-colors;
+    background: #720886;
+    box-shadow: 0 4px 14px rgba(114, 8, 134, 0.2);
+  }
+
+  .btn-accent:hover {
+    background: #8a0aa3;
+  }
+
+  /* Severity / status badges - glass style */
+  .glass-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full
+           text-[11px] font-semibold;
+    border: 1px solid transparent;
+  }
+
+  .glass-badge-green {
+    @apply glass-badge;
+    background: hsl(var(--success) / 0.12);
+    color: hsl(var(--success));
+    border-color: hsl(var(--success) / 0.2);
+  }
+
+  .glass-badge-red {
+    @apply glass-badge;
+    background: hsl(var(--destructive) / 0.12);
+    color: hsl(var(--destructive));
+    border-color: hsl(var(--destructive) / 0.2);
+  }
+
+  .glass-badge-amber {
+    @apply glass-badge;
+    background: hsl(var(--warning) / 0.12);
+    color: hsl(var(--warning));
+    border-color: hsl(var(--warning) / 0.2);
+  }
+
+  .glass-badge-purple {
+    @apply glass-badge;
+    background: hsl(var(--primary) / 0.12);
+    color: hsl(var(--primary));
+    border-color: hsl(var(--primary) / 0.2);
+  }
+
+  .glass-badge-muted {
+    @apply glass-badge;
+    background: hsl(var(--muted));
+    color: hsl(var(--muted-foreground));
+    border-color: hsl(var(--border));
+  }
+
+  /* Deep Strategy Gradient (for auth pages) */
+  .gradient-deep-strategy {
+    background: linear-gradient(135deg, #720886 0%, #7D4F8A 100%);
+  }
+
+  /* Mercury-style gradient text */
+  .gradient-text-aubergine {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #720886 0%, #7D4F8A 100%);
+  }
+}
+
+/* ============================================================================
+   Utilities
+   ============================================================================ */
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Glass effect - minimalist */
+  .glass {
+    @apply backdrop-blur-xl;
+    background: hsla(var(--card), 0.8);
+  }
+
+  /* Chart utilities */
+  .chart-positive {
+    color: hsl(var(--chart-positive));
+  }
+
+  .chart-negative {
+    color: hsl(var(--chart-negative));
+  }
+
+  /* Big number display (Montserrat) */
+  .display-number {
+    font-family: var(--font-heading), system-ui, sans-serif;
+    @apply font-bold tracking-tight;
+  }
+
+  .display-number-xl {
+    @apply display-number text-4xl md:text-5xl;
+  }
+
+  .display-number-lg {
+    @apply display-number text-3xl;
+  }
+
+  /* Decimal styling for numbers */
+  .decimal-small {
+    @apply text-[0.65em] opacity-70;
+  }
+
+  /* Animate on scroll in */
+  .animate-in {
+    animation: fadeIn 0.3s ease-out;
+  }
+
+  /* Page transitions */
+  .page-enter {
+    animation: pageEnter 0.4s ease-out;
+  }
+
+  @keyframes pageEnter {
+    0% {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Floating animation for cards */
+  .float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  /* Subtle noise texture overlay for depth */
+  .noise-bg::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.015;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .dark .noise-bg::before {
+    opacity: 0.03;
+  }
+
+  /* Stagger animation helpers */
+  .stagger-in > * {
+    animation: staggerFadeIn 0.4s ease-out both;
+  }
+
+  .stagger-in > *:nth-child(1) { animation-delay: 0ms; }
+  .stagger-in > *:nth-child(2) { animation-delay: 60ms; }
+  .stagger-in > *:nth-child(3) { animation-delay: 120ms; }
+  .stagger-in > *:nth-child(4) { animation-delay: 180ms; }
+  .stagger-in > *:nth-child(5) { animation-delay: 240ms; }
+  .stagger-in > *:nth-child(6) { animation-delay: 300ms; }
+  .stagger-in > *:nth-child(7) { animation-delay: 360ms; }
+  .stagger-in > *:nth-child(8) { animation-delay: 420ms; }
+
+  @keyframes staggerFadeIn {
+    0% { opacity: 0; transform: translateY(8px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Shimmer loading effect */
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      hsl(var(--muted)) 25%,
+      hsl(var(--muted-foreground) / 0.08) 50%,
+      hsl(var(--muted)) 75%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s ease-in-out infinite;
+  }
+
+  @keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+}
+
+/* ============================================================================
+   Reduced Motion
+   ============================================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ============================================================================
+   Focus & Keyboard Navigation
+   ============================================================================ */
+
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Skip-to-content styling */
+a[href="#main-content"]:focus {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 9999;
+  padding: 0.75rem 1.5rem;
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  border-radius: 9999px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================================================================
+   Custom Scrollbar
+   ============================================================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply rounded-full;
+  background: hsl(var(--border));
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+/* ============================================================================
+   Lightweight Charts — hide third-party attribution logo
+   We use the open-source library (Apache 2.0) as a rendering engine.
+   ============================================================================ */
+
+[class*="tv-lightweight-charts"] a[href*="tradingview"],
+[class*="tv-lightweight-charts"] div[style*="position: absolute"] a,
+div[data-lw-chart] a,
+.tv-lightweight-charts a[target="_blank"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* ============================================================================
+   Number Input Cleanup
+   ============================================================================ */
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+/* ============================================================================
+   Selection Color
+   ============================================================================ */
+
+::selection {
+  background: hsl(var(--primary) / 0.2);
+  color: hsl(var(--primary));
+}
+
+/* ============================================================================
+   Landing Page — Dark Mode Isolation
+   The public landing page uses a forced-dark scheme via the .landing-dark class.
+   These overrides ensure child components (Logo, ThemeToggle, etc.) render
+   correctly against the dark background without polluting the global theme.
+   ============================================================================ */
+
+.landing-dark {
+  /* Force text selection to match dark bg */
+  --selection-bg: rgba(114, 8, 134, 0.35);
+  --selection-fg: #c77ddb;
+  color-scheme: dark;
+}
+
+.landing-dark ::selection {
+  background: var(--selection-bg);
+  color: var(--selection-fg);
+}
+
+/* Override the Logo text to white on dark landing */
+.landing-dark .font-heading .text-foreground,
+.landing-dark span.text-foreground {
+  color: white;
+}
+
+/* Fix glass-header on dark landing */
+.landing-dark .glass-header {
+  background: rgba(10, 10, 15, 0.8);
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+/* Scrollbar on dark landing */
+.landing-dark::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.landing-dark::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

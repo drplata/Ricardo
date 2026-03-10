@@ -1,0 +1,361 @@
+{
+  "name": "NASDAQ 100 Tradeable",
+  "description": "NASDAQ 100 stocks validated for Alpaca trading, Yahoo Finance data, and FMP fundamentals",
+  "lastUpdated": "2026-01-30",
+  "totalAssets": 50,
+  "market": "us",
+  "asset_class": "equity",
+  "exchange": "NASDAQ",
+  "stocks": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "industry": "Consumer Electronics",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "sector": "Consumer Discretionary",
+      "industry": "Internet Retail",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc. Class A",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms, Inc.",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "GOOG",
+      "name": "Alphabet Inc. Class C",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Discretionary",
+      "industry": "Auto Manufacturers",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "sector": "Consumer Defensive",
+      "industry": "Discount Stores",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "PEP",
+      "name": "PepsiCo, Inc.",
+      "sector": "Consumer Defensive",
+      "industry": "Beverages - Non-Alcoholic",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "ADBE",
+      "name": "Adobe Inc.",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix, Inc.",
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "CMCSA",
+      "name": "Comcast Corporation",
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "TMUS",
+      "name": "T-Mobile US, Inc.",
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "TXN",
+      "name": "Texas Instruments Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "INTU",
+      "name": "Intuit Inc.",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "AMGN",
+      "name": "Amgen Inc.",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "ISRG",
+      "name": "Intuitive Surgical, Inc.",
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "HON",
+      "name": "Honeywell International Inc.",
+      "sector": "Industrials",
+      "industry": "Conglomerates",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "BKNG",
+      "name": "Booking Holdings Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "SBUX",
+      "name": "Starbucks Corporation",
+      "sector": "Consumer Cyclical",
+      "industry": "Restaurants",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "VRTX",
+      "name": "Vertex Pharmaceuticals Inc.",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "ADI",
+      "name": "Analog Devices, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "MDLZ",
+      "name": "Mondelez International, Inc.",
+      "sector": "Consumer Defensive",
+      "industry": "Confectioners",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "GILD",
+      "name": "Gilead Sciences, Inc.",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "ADP",
+      "name": "Automatic Data Processing, Inc.",
+      "sector": "Industrials",
+      "industry": "Staffing & Employment Services",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "REGN",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "LRCX",
+      "name": "Lam Research Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "PYPL",
+      "name": "PayPal Holdings, Inc.",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "KLAC",
+      "name": "KLA Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "SNPS",
+      "name": "Synopsys, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "MELI",
+      "name": "MercadoLibre, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "CHTR",
+      "name": "Charter Communications, Inc.",
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "MNST",
+      "name": "Monster Beverage Corporation",
+      "sector": "Consumer Defensive",
+      "industry": "Beverages - Non-Alcoholic",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "CTAS",
+      "name": "Cintas Corporation",
+      "sector": "Industrials",
+      "industry": "Specialty Business Services",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "ORLY",
+      "name": "O'Reilly Automotive, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Specialty Retail",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "KDP",
+      "name": "Keurig Dr Pepper Inc.",
+      "sector": "Consumer Defensive",
+      "industry": "Beverages - Non-Alcoholic",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "FTNT",
+      "name": "Fortinet, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "MAR",
+      "name": "Marriott International, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Lodging",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "AZN",
+      "name": "AstraZeneca PLC",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors N.V.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    }
+  ]
+}

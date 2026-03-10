@@ -1,0 +1,21 @@
+# Strategy Investor — Code Ownership
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owner for everything
+* @ricardogarciagallego
+
+# Security-critical paths
+src/auth/                   @ricardogarciagallego
+src/api/routes/auth.py      @ricardogarciagallego
+src/core/sentry.py          @ricardogarciagallego
+
+# Database & migrations
+src/database/               @ricardogarciagallego
+alembic/                    @ricardogarciagallego
+
+# Billing & financial
+src/api/routes/billing.py   @ricardogarciagallego
+src/services/paper_trading_engine.py @ricardogarciagallego
+
+# CI/CD
+.github/                    @ricardogarciagallego

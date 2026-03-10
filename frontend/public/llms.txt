@@ -1,0 +1,24 @@
+# Strategy Investor
+
+> AI-powered investment platform for portfolio management, options trading, crypto, and tax optimization.
+
+## About
+
+Strategy Investor is a web-based robo-advisor that combines AI-driven analysis with traditional financial modeling. It provides portfolio management, real-time market data, options pricing, crypto tracking, and automated tax-loss harvesting.
+
+## Features
+
+- AI portfolio analysis with multi-agent architecture
+- Options pricing (Black-Scholes, Monte Carlo)
+- Cryptocurrency tracking and recommendations
+- Tax-loss harvesting automation
+- Broker integration via SnapTrade
+- Multi-currency support (30+ currencies)
+- Real-time market data and news signals
+
+## Links
+
+- Website: https://strategy-investor.com
+- Privacy Policy: https://strategy-investor.com/privacy
+- Terms of Service: https://strategy-investor.com/terms
+- Accessibility: https://strategy-investor.com/accessibility

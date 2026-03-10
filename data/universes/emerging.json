@@ -1,0 +1,163 @@
+{
+  "name": "Emerging Markets ADRs Tradeable",
+  "description": "Major emerging market companies listed as ADRs on US exchanges, validated for Alpaca trading",
+  "lastUpdated": "2026-01-30",
+  "totalAssets": 20,
+  "market": "emerging",
+  "asset_class": "equity",
+  "exchange": "NYSE/NASDAQ (ADRs)",
+  "stocks": [
+    {
+      "symbol": "BABA",
+      "name": "Alibaba Group Holding Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "country": "China",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "JD",
+      "name": "JD.com, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "country": "China",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "PDD",
+      "name": "PDD Holdings Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "country": "China",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "BIDU",
+      "name": "Baidu, Inc.",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "country": "China",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "NIO",
+      "name": "NIO Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Manufacturers",
+      "country": "China",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "VALE",
+      "name": "Vale S.A.",
+      "sector": "Basic Materials",
+      "industry": "Mining",
+      "country": "Brazil",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "ITUB",
+      "name": "Itaú Unibanco Holding S.A.",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "country": "Brazil",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "PBR",
+      "name": "Petróleo Brasileiro S.A. - Petrobras",
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "country": "Brazil",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "ABEV",
+      "name": "Ambev S.A.",
+      "sector": "Consumer Defensive",
+      "industry": "Beverages - Brewers",
+      "country": "Brazil",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "BBD",
+      "name": "Banco Bradesco S.A.",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "country": "Brazil",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "GRAB",
+      "name": "Grab Holdings Limited",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "country": "Singapore",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "SE",
+      "name": "Sea Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "country": "Singapore",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "NTES",
+      "name": "NetEase, Inc.",
+      "sector": "Communication Services",
+      "industry": "Electronic Gaming & Multimedia",
+      "country": "China",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "TCOM",
+      "name": "Trip.com Group Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "country": "China",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "ZTO",
+      "name": "ZTO Express (Cayman) Inc.",
+      "sector": "Industrials",
+      "industry": "Integrated Freight & Logistics",
+      "country": "China",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "MELI",
+      "name": "MercadoLibre, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "country": "Argentina",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "NU",
+      "name": "Nu Holdings Ltd.",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "country": "Brazil",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "XPEV",
+      "name": "XPeng Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Manufacturers",
+      "country": "China",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "LI",
+      "name": "Li Auto Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Manufacturers",
+      "country": "China",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    }
+  ]
+}

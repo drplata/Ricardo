@@ -1,0 +1,43 @@
+[Unit]
+Description=Strategy Investor FastAPI Application
+After=network.target postgresql.service redis.service
+Wants=postgresql.service redis.service
+
+[Service]
+Type=simple
+User=appuser
+Group=appuser
+WorkingDirectory=/opt/robo-advisor
+Environment=PATH=/opt/robo-advisor/.venv/bin:/usr/local/bin:/usr/bin
+EnvironmentFile=/opt/robo-advisor/.env
+
+ExecStart=/opt/robo-advisor/.venv/bin/uvicorn src.api.main:app \
+    --host 127.0.0.1 \
+    --port 8000 \
+    --workers 2 \
+    --limit-concurrency 100 \
+    --timeout-keep-alive 30
+
+Restart=always
+RestartSec=5
+StartLimitInterval=60
+StartLimitBurst=3
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=strategy-investor-api
+
+# Security hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/robo-advisor/logs
+
+# Resource limits
+MemoryMax=2G
+CPUQuota=200%
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,171 @@
+{
+  "name": "European ADRs Tradeable",
+  "description": "Major European companies listed as ADRs on US exchanges, validated for Alpaca trading",
+  "lastUpdated": "2026-01-30",
+  "totalAssets": 25,
+  "market": "europe",
+  "asset_class": "equity",
+  "exchange": "NYSE/NASDAQ (ADRs)",
+  "stocks": [
+    {
+      "symbol": "ASML",
+      "name": "ASML Holding N.V.",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment",
+      "country": "Netherlands",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "NVO",
+      "name": "Novo Nordisk A/S",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers",
+      "country": "Denmark",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "SAP",
+      "name": "SAP SE",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "country": "Germany",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "SHEL",
+      "name": "Shell plc",
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "country": "United Kingdom",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "AZN",
+      "name": "AstraZeneca PLC",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers",
+      "country": "United Kingdom",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "BP",
+      "name": "BP p.l.c.",
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "country": "United Kingdom",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "GSK",
+      "name": "GSK plc",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers",
+      "country": "United Kingdom",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "UL",
+      "name": "Unilever PLC",
+      "sector": "Consumer Defensive",
+      "industry": "Household Products",
+      "country": "United Kingdom",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "DEO",
+      "name": "Diageo plc",
+      "sector": "Consumer Defensive",
+      "industry": "Beverages - Wineries & Distilleries",
+      "country": "United Kingdom",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "HSBC",
+      "name": "HSBC Holdings plc",
+      "sector": "Financial Services",
+      "industry": "Banks - Diversified",
+      "country": "United Kingdom",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "RIO",
+      "name": "Rio Tinto Group",
+      "sector": "Basic Materials",
+      "industry": "Mining",
+      "country": "United Kingdom",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "BHP",
+      "name": "BHP Group Limited",
+      "sector": "Basic Materials",
+      "industry": "Mining",
+      "country": "Australia",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "SNY",
+      "name": "Sanofi",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers",
+      "country": "France",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "NVS",
+      "name": "Novartis AG",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers",
+      "country": "Switzerland",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "UBS",
+      "name": "UBS Group AG",
+      "sector": "Financial Services",
+      "industry": "Banks - Diversified",
+      "country": "Switzerland",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "LYG",
+      "name": "Lloyds Banking Group plc",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "country": "United Kingdom",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "BIDU",
+      "name": "Nokia Corporation",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "country": "Finland",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "E",
+      "name": "Eni S.p.A.",
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "country": "Italy",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "EQNR",
+      "name": "Equinor ASA",
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "country": "Norway",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    },
+    {
+      "symbol": "SAN",
+      "name": "Banco Santander, S.A.",
+      "sector": "Financial Services",
+      "industry": "Banks - Diversified",
+      "country": "Spain",
+      "validated": {"alpaca": true, "yahooFinance": true, "fmp": true, "validatedAt": "2026-01-30"}
+    }
+  ]
+}

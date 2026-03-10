@@ -1,0 +1,8 @@
+# Trivy vulnerability ignore list
+# Only add CVEs here when no fixed version is available upstream.
+# Review and remove entries when patches are released.
+
+# nltk 3.9.2 Zip Slip vulnerability — no fix available as of 2026-02-20
+# We don't use nltk's downloader in production (only TextBlob sentiment).
+# Tracked: https://avd.aquasec.com/nvd/cve-2025-14009
+CVE-2025-14009

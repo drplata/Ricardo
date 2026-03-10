@@ -1,0 +1,40 @@
+[Unit]
+Description=Strategy Investor API (Staging)
+After=network.target postgresql.service redis.service
+Wants=postgresql.service redis.service
+
+[Service]
+Type=simple
+User=appuser
+Group=appuser
+WorkingDirectory=/opt/robo-advisor-staging
+Environment=PATH=/opt/robo-advisor-staging/.venv/bin:/usr/local/bin:/usr/bin
+EnvironmentFile=/opt/robo-advisor-staging/.env
+
+ExecStart=/opt/robo-advisor-staging/.venv/bin/uvicorn src.api.main:app \
+    --host 127.0.0.1 \
+    --port 8001 \
+    --workers 1 \
+    --limit-concurrency 50 \
+    --timeout-keep-alive 30
+
+Restart=always
+RestartSec=5
+StartLimitInterval=60
+StartLimitBurst=3
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=strategy-investor-staging
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/robo-advisor-staging/logs
+
+MemoryMax=1G
+CPUQuota=100%
+
+[Install]
+WantedBy=multi-user.target

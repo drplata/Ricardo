@@ -1,0 +1,96 @@
+# Core Dependencies (updated 2026-02-05)
+smolagents==1.24.0
+yfinance==0.2.51
+numpy==2.3.5
+pandas==2.3.3
+plotly==6.5.2
+duckduckgo-search==8.1.1
+textblob==0.19.0
+nltk==3.9.3
+sqlalchemy==2.0.46
+alembic>=1.13.0          # Database migrations
+psycopg2-binary==2.9.11
+matplotlib==3.10.8
+scikit-learn==1.8.0
+scipy==1.17.0
+joblib==1.5.3
+numba>=0.60.0           # JIT compilation for compute-intensive operations
+dbnomics>=1.2.0         # DBnomics API client — international macro data (61+ providers)
+
+# RL Portfolio Optimization (Phase K.7b)
+stable-baselines3>=2.3.0  # PPO / A2C / DDPG implementations (MIT)
+gymnasium>=1.0.0          # RL environment interface (MIT)
+
+# AI/LLM Integration
+anthropic==0.77.1        # Claude API client (with prompt caching support)
+httpx>=0.27.0            # HTTP client (used by Gemini REST API service)
+
+# Authentication & Security
+argon2-cffi==25.1.0      # Argon2 password hashing (PHC winner)
+PyJWT==2.11.0            # JWT token handling
+pyotp==2.9.0             # TOTP for 2FA
+qrcode[pil]==8.2         # QR code generation for 2FA setup
+cryptography==46.0.5     # Cryptographic primitives (CVE-2026-26007 fix)
+passlib[argon2]==1.7.4   # Password hashing utilities
+python-dotenv==1.2.1     # Environment variable management
+email-validator==2.3.0   # Email validation
+zxcvbn==4.4.28           # Password strength estimation
+
+# Caching & Performance
+redis==7.1.0             # Redis client for production caching
+cachetools>=5.5,<7       # Caching utilities
+
+# Task Scheduling
+APScheduler>=3.10.0      # Background job scheduling for ops scheduler
+
+# Report Generation
+reportlab==4.4.9         # PDF generation
+openpyxl==3.1.5          # Excel file generation
+XlsxWriter==3.2.0        # Alternative Excel writer
+
+# Trading API (SnapTrade — no pip package needed; uses httpx REST calls)
+
+# Payment Processing
+stripe==14.3.0           # Stripe API for subscriptions and payments (upgraded from 11.4.1)
+                         # Note: v14 uses StripeClient pattern - migration complete
+
+# API Server (for webhooks)
+fastapi==0.128.3         # Fast API framework (upgraded - supports starlette>=0.52 for security fixes)
+uvicorn==0.32.0          # ASGI server to run FastAPI
+python-multipart>=0.0.9  # Required for file uploads in FastAPI
+slowapi>=0.1.9           # Rate limiting for FastAPI
+starlette>=0.52.0        # Security fixes (compatible with fastapi 0.128.3+)
+
+# MCP (Model Context Protocol) Server
+mcp>=1.26.0              # MCP SDK for custom financial data server
+
+# Error Tracking & Monitoring
+sentry-sdk[fastapi]>=2.0.0  # Sentry error tracking with FastAPI integration
+psutil>=5.9.0               # System resource monitoring (health endpoint)
+prometheus_client>=0.21.0   # Prometheus metrics (request latency, counters, histograms)
+
+# Security Scanning
+pip-audit>=2.7.0         # Dependency vulnerability scanner (used by SDLC SecurityAgent)
+
+# Security Updates
+protobuf>=6.33.0         # Security update
+filelock>=3.20.3         # Fix CVE-2025-68146 & CVE-2026-22701 (TOCTOU symlink vulnerability)
+
+# Security-pinned transitive dependencies (CVE fixes, 2026-03-09 audit)
+requests>=2.32.4         # Fix CVE-2024-47081 (used by yfinance, dbnomics, fmp, etc.)
+aiohttp>=3.13.3          # Fix 9 CVEs incl. CVE-2025-53643 (transitive via mcp/httpx)
+pillow>=12.1.1           # Fix CVE-2026-25990 (transitive via qrcode[pil])
+pynacl>=1.6.2            # Fix CVE-2025-69277 (transitive via cryptography)
+
+# =============================================================================
+# DEV-ONLY DEPENDENCIES — NOT needed in production Docker image
+# Install separately: pip install -r requirements-dev.txt
+# =============================================================================
+# pytest==9.0.2
+# pytest-cov>=4.0.0
+# pytest-asyncio>=0.23.0
+# pytest-timeout>=2.3.0
+# httpx-ws>=0.6.0           # Async WebSocket testing (avoids Starlette TestClient deadlocks)
+# locust>=2.32.0            # Load testing (locust -f tests/load/locustfile.py)
+# jupyter==1.1.1
+# nbconvert>=7.16.6

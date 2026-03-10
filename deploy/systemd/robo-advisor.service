@@ -1,0 +1,39 @@
+[Unit]
+Description=Robo-Advisor Streamlit Application
+After=network.target postgresql.service redis.service
+Wants=postgresql.service redis.service
+
+[Service]
+Type=simple
+User=appuser
+Group=appuser
+WorkingDirectory=/opt/robo-advisor
+Environment=PATH=/opt/robo-advisor/.venv/bin:/usr/local/bin:/usr/bin
+EnvironmentFile=/opt/robo-advisor/.env
+
+ExecStart=/opt/robo-advisor/.venv/bin/streamlit run app/streamlit_app.py \
+    --server.port=8501 \
+    --server.address=127.0.0.1 \
+    --server.headless=true \
+    --server.enableCORS=false \
+    --server.enableXsrfProtection=true \
+    --browser.gatherUsageStats=false
+
+Restart=always
+RestartSec=5
+StartLimitInterval=60
+StartLimitBurst=3
+
+# Security hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/robo-advisor/logs
+
+# Resource limits
+MemoryMax=2G
+CPUQuota=150%
+
+[Install]
+WantedBy=multi-user.target

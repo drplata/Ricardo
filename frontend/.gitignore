@@ -1,0 +1,14 @@
+frontend/coverage/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Environment (credentials)
+.env.local
+.env.*.local
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+e2e/.auth/

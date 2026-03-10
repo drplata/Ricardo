@@ -1,0 +1,12 @@
+{
+  "extends": "next/core-web-vitals",
+  "overrides": [
+    {
+      "files": ["**/__tests__/**", "**/*.test.{ts,tsx}", "**/__mocks__/**"],
+      "rules": {
+        "react/display-name": "off",
+        "@next/next/no-html-link-for-pages": "off"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "type": "object",
+  "properties": {
+    "portfolio_id": {
+      "type": "string",
+      "description": "Unique identifier for the portfolio."
+    },
+    "user_id": {
+      "type": "string",
+      "description": "Identifier for the user who owns the portfolio."
+    },
+    "investments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ticker": {
+            "type": "string",
+            "description": "Stock ticker symbol."
+          },
+          "quantity": {
+            "type": "number",
+            "description": "Number of shares held."
+          },
+          "purchase_price": {
+            "type": "number",
+            "description": "Price at which the stock was purchased."
+          },
+          "current_price": {
+            "type": "number",
+            "description": "Current market price of the stock."
+          },
+          "date_purchased": {
+            "type": "string",
+            "format": "date",
+            "description": "Date when the stock was purchased."
+          }
+        },
+        "required": ["ticker", "quantity", "purchase_price", "current_price", "date_purchased"]
+      },
+      "description": "List of investments in the portfolio."
+    },
+    "total_investment": {
+      "type": "number",
+      "description": "Total amount invested in the portfolio."
+    },
+    "current_value": {
+      "type": "number",
+      "description": "Current total value of the portfolio."
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp when the portfolio was created."
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp when the portfolio was last updated."
+    }
+  },
+  "required": ["portfolio_id", "user_id", "investments", "total_investment", "current_value", "created_at", "updated_at"]
+}

@@ -1,0 +1,32 @@
+# =============================================================================
+# LEGACY systemd unit — DO NOT USE
+# Use deploy/systemd/strategy-investor-api.service instead.
+#
+# This file previously contained hardcoded API keys and credentials.
+# All secrets must be stored in /opt/robo-advisor/.env (chmod 600)
+# and loaded via EnvironmentFile= in the systemd unit.
+# =============================================================================
+
+[Unit]
+Description=Robo-Advisor FastAPI Service (LEGACY — see deploy/systemd/)
+After=network.target
+
+[Service]
+Type=simple
+User=appuser
+Group=appuser
+WorkingDirectory=/opt/robo-advisor
+EnvironmentFile=/opt/robo-advisor/.env
+ExecStart=/opt/robo-advisor/.venv/bin/uvicorn src.api.main:app --host 127.0.0.1 --port 8000 --workers 2
+Restart=always
+RestartSec=10
+
+# Security hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/robo-advisor/logs
+
+[Install]
+WantedBy=multi-user.target

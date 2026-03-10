@@ -1,0 +1,36 @@
+# https://www.robotstxt.org/robotstxt.html
+
+User-agent: *
+Allow: /
+
+# Static assets
+Allow: /strategies
+Allow: /strategies/*
+
+# Don't index authenticated pages
+Disallow: /dashboard
+Disallow: /portfolios
+Disallow: /watchlist
+Disallow: /trading
+Disallow: /billing
+Disallow: /analysis
+Disallow: /options
+Disallow: /crypto
+Disallow: /tax
+Disallow: /settings
+Disallow: /admin
+Disallow: /signals
+Disallow: /news
+Disallow: /calendars
+Disallow: /data-export
+Disallow: /broker
+
+# Auth pages
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /verify-email
+
+# Sitemap
+Sitemap: https://strategy-investor.com/sitemap.xml
